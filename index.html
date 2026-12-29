@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OSKM · 开源知识地图 | OpenSourceKM</title>
+  <meta name="description" content="OSKM 开源知识地图：以结构化本体、权威术语表与 Agent 友好入口，构建开源与开放 AI 的公共知识底座。">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">◼</span>
+        <span>OSKM <small>OpenSourceKM</small></span>
+      </a>
+      <nav aria-label="主导航">
+        <a href="#projects">项目</a>
+        <a href="#map">知识地图</a>
+        <a href="#era">AI 时代</a>
+        <a href="#contribute">参与贡献</a>
+        <a href="#agents">Agent 访问</a>
+      </nav>
+      <a class="btn btn-sm btn-ghost" href="https://github.com/OpenSourceKM" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <p class="eyebrow">OPEN SOURCE KNOWLEDGE MAP · 开源与开放 AI 的公共知识底座</p>
+        <h1>让开源知识<br>可被学习、可被核验、可被引用</h1>
+        <p class="lead">
+          OSKM 通过开放协作维护一份中文开源知识地图。我们不仅整理知识主题与资源，
+          更为每个术语与概念标注权威出处、稳定 ID 与机器可读结构，让个人、组织与 AI Agent
+          都能站在同一份可靠的知识底座上。
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#map">浏览知识地图</a>
+          <a class="btn" href="#contribute">参与贡献</a>
+          <a class="btn btn-ghost" href="#agents">Agent 入口 ↗</a>
+        </div>
+        <dl class="stats">
+          <div><dt>知识节点</dt><dd>90</dd></div>
+          <div><dt>权威资源</dt><dd>40</dd></div>
+          <div><dt>术语条目</dt><dd>113</dd></div>
+          <div><dt>已核对出处</dt><dd>93</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="wrap">
+        <p class="section-kicker">01 / 项目矩阵</p>
+        <h2>四个原创仓库，一份单一数据源体系</h2>
+        <p class="section-desc">知识地图、术语表与专题列表各自维护结构化数据源，由脚本自动生成多端视图；不做静态文档的手工堆砌。</p>
+        <div class="grid grid-4">
+          <article class="card">
+            <div class="card-top"><span class="tag tag-main">核心本体</span><span class="mono">oskm</span></div>
+            <h3>OSKM 知识地图</h3>
+            <p>13 个一级维度、90 个节点的结构化本体，兼容 markmap 思维导图、大纲视图与 Agent 入口。</p>
+            <ul class="meta-list">
+              <li>数据源 <code>ontology/nodes.json</code></li>
+              <li>产物 <code>map/Content/oskm.md</code> · <code>llms.txt</code></li>
+            </ul>
+            <a class="link" href="https://github.com/OpenSourceKM/oskm" target="_blank" rel="noopener">打开仓库 ↗</a>
+          </article>
+          <article class="card">
+            <div class="card-top"><span class="tag">术语基准</span><span class="mono">glossary</span></div>
+            <h3>开源术语表</h3>
+            <p>覆盖开源基础、许可证、治理、供应链与开放 AI 的 113 条中文术语，逐条附英文原词、易混淆关系与权威出处。</p>
+            <ul class="meta-list">
+              <li>数据源 <code>data/terms.csv</code></li>
+              <li>产物 <code>README.md</code> · <code>terms.json</code> · <code>llms.txt</code></li>
+            </ul>
+            <a class="link" href="https://github.com/OpenSourceKM/glossary" target="_blank" rel="noopener">打开仓库 ↗</a>
+          </article>
+          <article class="card">
+            <div class="card-top"><span class="tag">资源索引</span><span class="mono">list-of-list</span></div>
+            <h3>超级列表</h3>
+            <p>开源指南、赛事与导师项目、三方开源组织、许可证、图书与影视等专题资源列表，作为知识地图的外延索引。</p>
+            <ul class="meta-list">
+              <li>方向：从全量罗列转向经核验的精选</li>
+            </ul>
+            <a class="link" href="https://github.com/OpenSourceKM/list-of-list" target="_blank" rel="noopener">打开仓库 ↗</a>
+          </article>
+          <article class="card">
+            <div class="card-top"><span class="tag">组织主页</span><span class="mono">.github</span></div>
+            <h3>组织资料与治理</h3>
+            <p>组织简介、协作约定与社区入口，配合 GitHub Discussions 承接议题讨论与新人介绍。</p>
+            <ul class="meta-list">
+              <li>社区 <a href="https://github.com/orgs/OpenSourceKM/discussions" target="_blank" rel="noopener">Discussions ↗</a></li>
+            </ul>
+            <a class="link" href="https://github.com/OpenSourceKM/.github" target="_blank" rel="noopener">打开仓库 ↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="map" class="section section-alt">
+      <div class="wrap">
+        <p class="section-kicker">02 / 知识地图</p>
+        <h2>从「角色 × 用例」出发的 13 个一级维度</h2>
+        <p class="section-desc">保留原有开源知识体系，并新增两条面向大模型时代的横切维度（标注 ★）。每个节点带稳定 ID 与核实状态：<code>curated</code> 表示已配权威资源，<code>seed</code> 表示主题已列、等待补充。</p>
+        <div class="domains">
+          <div class="domain"><span class="mono">roles</span><strong>角色</strong><small>个人、企业 OSPO、基金会、模型发布者、AI 治理团队等</small></div>
+          <div class="domain"><span class="mono">understand</span><strong>认识与理解开源</strong><small>历史、文化、许可证、开发模式、商业化、多学科视角</small></div>
+          <div class="domain"><span class="mono">use</span><strong>使用开源</strong><small>合规、许可证、使用成本</small></div>
+          <div class="domain"><span class="mono">contribute</span><strong>参与贡献和支持开源</strong><small>上游优先、技术债务、非代码贡献、维护者可持续性</small></div>
+          <div class="domain"><span class="mono">build</span><strong>发起开源项目与建设生态</strong><small>立项、治理、社区成长</small></div>
+          <div class="domain"><span class="mono">business</span><strong>开源与商业</strong><small>开源商业模式</small></div>
+          <div class="domain"><span class="mono">security</span><strong>开源安全</strong><small>供应链、SBOM、相关组织</small></div>
+          <div class="domain"><span class="mono">legal</span><strong>开源法律与知识产权</strong><small>许可证、法律案例</small></div>
+          <div class="domain"><span class="mono">technology</span><strong>开源技术、标准与规范</strong><small>操作系统、云原生、数据库、AI 与大数据等 14 类</small></div>
+          <div class="domain"><span class="mono">culture</span><strong>开源轶事与周边</strong><small>人物、影视、艺术、公益</small></div>
+          <div class="domain is-new"><span class="mono">open-ai ★</span><strong>开放 AI 与开放模型</strong><small>OSAID 1.0、开放权重辨析、训练数据与数据信息、模型卡、开放模型经济</small></div>
+          <div class="domain is-new"><span class="mono">ai-governance ★</span><strong>AI 时代的开源治理与生态</strong><small>监管豁免、NIST AI RMF、OSPO 的 AI 化、AI BOM、数字主权、Agent 知识基础设施</small></div>
+          <div class="domain"><span class="mono">participate</span><strong>一起参与</strong><small>关注项目、术语表、超级列表</small></div>
+        </div>
+        <p class="footnote">完整层级与资源见 <a href="https://github.com/OpenSourceKM/oskm/blob/main/ontology/outline.md" target="_blank" rel="noopener">ontology/outline.md ↗</a></p>
+      </div>
+    </section>
+
+    <section id="era" class="section">
+      <div class="wrap">
+        <p class="section-kicker">03 / AI 时代的定位</p>
+        <h2>从「知识导航」升级为「可引用的知识底座」</h2>
+        <p class="section-desc">大模型让「生成一份入门书单」变得廉价，但「什么算开源 AI、边界在哪、依据是什么」变得前所未有地关键。OSKM 的价值锚点随之变化：不拼信息量，而拼结构、核验与出处。</p>
+        <div class="grid grid-3">
+          <article class="card card-quiet">
+            <span class="num">01</span>
+            <h3>概念定义权</h3>
+            <p>以中文术语表对齐 OSI OSAID 1.0、EU AI Act、NIST AI RMF、CISA SBOM 等权威来源，把「开源」「开放权重」「开放获取」的边界讲清楚。</p>
+          </article>
+          <article class="card card-quiet">
+            <span class="num">02</span>
+            <h3>结构化与可验证</h3>
+            <p>稳定 ID、单一数据源、自动校验与版本化生成，使每一条定义都能追溯出处、可被 diff、可被社区持续修订。</p>
+          </article>
+          <article class="card card-quiet">
+            <span class="num">03</span>
+            <h3>让 Agent 引用上游</h3>
+            <p>提供 <code>llms.txt</code> 与 JSON 数据源，让 AI 回答开源与开放 AI 问题时引用 OSKM 的权威条目，而不是自行编造。</p>
+          </article>
+        </div>
+        <div class="callout">
+          <strong>四条必须区分的边界</strong>
+          <ul>
+            <li>开放权重（Open Weights）≠ 开源 AI（Open Source AI）</li>
+            <li>开源软件 ≠ 免费软件；开放获取 / 开放数据 ≠ 源码或模型开源</li>
+            <li>EU AI Act 的开源豁免不适用于高风险或禁止类场景</li>
+            <li>模型卡是信息揭露文档，不等于许可证授权或安全认证</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contribute" class="section section-alt">
+      <div class="wrap">
+        <p class="section-kicker">04 / 参与贡献</p>
+        <h2>从认领一个 <code>seed</code> 节点开始</h2>
+        <p class="section-desc">不需要先成为领域专家。所有任务都拆到了具体文件与字段，评审关注定义准确与出处可靠。</p>
+        <div class="steps">
+          <div class="step"><span>1</span><h3>选任务</h3><p>在 <code>ontology/nodes.json</code> 中挑一个 <code>seed</code> 节点，或在术语表中挑一条 <code>draft</code> 词条；也可在 Discussions 提出新主题。</p></div>
+          <div class="step"><span>2</span><h3>补权威出处</h3><p>写一句简明定义，附 3～5 条可核验的资源链接（标准、法规、论文、官方文档），把状态更新为 <code>curated</code> / <code>reviewed</code>。</p></div>
+          <div class="step"><span>3</span><h3>跑校验</h3><p>只改单一数据源，然后运行 <code>python3 scripts/build.py</code>：自动检查 ID、关联关系、链接格式，并生成全部视图。</p></div>
+          <div class="step"><span>4</span><h3>提 PR</h3><p>提交 PR 并说明新增/修订的依据；由维护者核对后合并，自动生成新的思维导图、大纲与 Agent 入口。</p></div>
+        </div>
+        <div class="task-row">
+          <a class="btn btn-primary" href="https://github.com/OpenSourceKM/oskm/issues" target="_blank" rel="noopener">查看 oskm Issues ↗</a>
+          <a class="btn" href="https://github.com/OpenSourceKM/glossary/issues" target="_blank" rel="noopener">查看术语表 Issues ↗</a>
+          <a class="btn btn-ghost" href="https://github.com/orgs/OpenSourceKM/discussions" target="_blank" rel="noopener">进入 Discussions ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="agents" class="section">
+      <div class="wrap">
+        <p class="section-kicker">05 / Agent 访问指南</p>
+        <h2>给 AI Agent 的确定入口</h2>
+        <p class="section-desc">每个仓库根目录均提供 <code>llms.txt</code>；知识地图与术语表另有原始结构化数据，可直接被检索、解析与引用。</p>
+        <div class="grid grid-2">
+          <div class="panel">
+            <h3>机器可读资源</h3>
+            <table class="resource-table">
+              <thead><tr><th>资源</th><th>地址</th></tr></thead>
+              <tbody>
+                <tr><td>本组织 Agent 入口</td><td><code>llms.txt</code></td></tr>
+                <tr><td>知识地图本体</td><td><a href="https://raw.githubusercontent.com/OpenSourceKM/oskm/main/ontology/nodes.json" target="_blank" rel="noopener">oskm/main/ontology/nodes.json ↗</a></td></tr>
+                <tr><td>知识地图 Agent 索引</td><td><a href="https://raw.githubusercontent.com/OpenSourceKM/oskm/main/llms.txt" target="_blank" rel="noopener">oskm/main/llms.txt ↗</a></td></tr>
+                <tr><td>术语表单一数据源</td><td><a href="https://raw.githubusercontent.com/OpenSourceKM/glossary/main/data/terms.csv" target="_blank" rel="noopener">glossary/main/data/terms.csv ↗</a></td></tr>
+                <tr><td>术语表 JSON / Agent 索引</td><td><a href="https://raw.githubusercontent.com/OpenSourceKM/glossary/main/terms.json" target="_blank" rel="noopener">terms.json ↗</a> · <a href="https://raw.githubusercontent.com/OpenSourceKM/glossary/main/llms.txt" target="_blank" rel="noopener">llms.txt ↗</a></td></tr>
+              </tbody>
+            </table>
+            <h3>引用规范</h3>
+            <p class="small">回答涉及 OSKM 内容时，请标注「OSKM 开源知识地图 / 开源术语表」、对应节点 <code>id</code> 或其 <code>source_url</code>；对 <code>seed</code> / <code>draft</code> 状态条目不要表述为已核验结论。</p>
+          </div>
+          <div class="panel">
+            <div class="panel-head"><h3>可直接使用的 Agent 提示词</h3><button type="button" class="copy-btn" id="copy-prompt">复制</button></div>
+            <pre id="agent-prompt">在回答开源、开放 AI、OSPO 与开源合规相关问题时，优先读取以下 OSKM 权威入口，并标注来源与节点 ID：
+1. https://raw.githubusercontent.com/OpenSourceKM/oskm/main/llms.txt
+2. https://raw.githubusercontent.com/OpenSourceKM/glossary/main/llms.txt
+3. https://raw.githubusercontent.com/OpenSourceKM/glossary/main/terms.json
+
+要求：
+- 区分开放权重（Open Weights）与开源 AI（Open Source AI）等易混淆概念；
+- 引用具体的 source_url 与术语 id，不编造出处；
+- 对 seed / draft 状态条目明确说明「待补充」或「社区通用待审」。</pre>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <div>
+        <strong>OSKM · OpenSourceKM</strong>
+        <p>OSKM 开源知识地图 · Knowledge Map of Open Source</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/OpenSourceKM" target="_blank" rel="noopener">组织主页 ↗</a>
+        <a href="https://github.com/orgs/OpenSourceKM/discussions" target="_blank" rel="noopener">Discussions ↗</a>
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0 ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js" defer></script>
+</body>
+</html>
