@@ -11,7 +11,7 @@ python3 -m http.server 8000
 
 ## 发布到 GitHub Pages
 
-在 GitHub 上创建 `OpenSourceKM/OpenSourceKM.github.io` 公开仓库后，把本目录推送到 `main` 分支，并在 Settings → Pages → Build and deployment 中选择 `Deploy from a branch` / `main` / `/ (root)`。站点地址即 `https://OpenSourceKM.github.io`。
+站点已上线：https://OpenSourceKM.github.io 。由 `OpenSourceKM/OpenSourceKM.github.io` 仓库的 `main` 分支 `/ (root)` 直接托管（Settings → Pages → Deploy from a branch）。推送 `main` 即自动重新构建，无构建脚本与依赖。
 
 ## 文件说明
 

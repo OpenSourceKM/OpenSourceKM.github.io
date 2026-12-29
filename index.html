@@ -52,8 +52,8 @@
     <section id="projects" class="section">
       <div class="wrap">
         <p class="section-kicker">01 / 项目矩阵</p>
-        <h2>四个原创仓库，一份单一数据源体系</h2>
-        <p class="section-desc">知识地图、术语表与专题列表各自维护结构化数据源，由脚本自动生成多端视图；不做静态文档的手工堆砌。</p>
+        <h2>四个内容仓库，一个组织级入口</h2>
+        <p class="section-desc">知识地图、术语表与专题列表各自维护结构化数据源，由脚本自动生成多端视图；不做静态文档的手工堆砌。<code>OpenSourceKM.github.io</code> 是统一入口，承载项目介绍、贡献指引与组织级 <code>llms.txt</code>。</p>
         <div class="grid grid-4">
           <article class="card">
             <div class="card-top"><span class="tag tag-main">核心本体</span><span class="mono">oskm</span></div>
@@ -78,10 +78,10 @@
           <article class="card">
             <div class="card-top"><span class="tag">资源索引</span><span class="mono">list-of-list</span></div>
             <h3>精选资源列表</h3>
-            <p>118 条经核验的开源与开放 AI 资源，覆盖指南、赛事、组织、许可证、图书、影视，以及开放模型与数据集、模型许可对照、AI 治理框架、OSPO 工具四类新清单。</p>
+            <p>118 条经核验的开源与开放 AI 资源，覆盖指南、赛事、组织、许可证、图书、影视，以及开放模型与数据集、模型许可对照、AI 治理框架、OSPO 工具四类新清单。README 为简短入口，完整清单在 <code>list.md</code>。</p>
             <ul class="meta-list">
               <li>数据源 <code>data/entries.csv</code></li>
-              <li>产物 <code>README.md</code> · <code>entries.json</code> · <code>llms.txt</code></li>
+              <li>产物 <code>list.md</code> · <code>entries.json</code> · <code>llms.txt</code></li>
             </ul>
             <a class="link" href="https://github.com/OpenSourceKM/list-of-list" target="_blank" rel="noopener">打开仓库 ↗</a>
           </article>
@@ -186,27 +186,32 @@
             <table class="resource-table">
               <thead><tr><th>资源</th><th>地址</th></tr></thead>
               <tbody>
-                <tr><td>本组织 Agent 入口</td><td><code>llms.txt</code></td></tr>
+                <tr><td>本组织 Agent 入口</td><td><a href="https://OpenSourceKM.github.io/llms.txt" target="_blank" rel="noopener">OpenSourceKM.github.io/llms.txt ↗</a></td></tr>
                 <tr><td>知识地图本体</td><td><a href="https://raw.githubusercontent.com/OpenSourceKM/oskm/main/ontology/nodes.json" target="_blank" rel="noopener">oskm/main/ontology/nodes.json ↗</a></td></tr>
                 <tr><td>知识地图 Agent 索引</td><td><a href="https://raw.githubusercontent.com/OpenSourceKM/oskm/main/llms.txt" target="_blank" rel="noopener">oskm/main/llms.txt ↗</a></td></tr>
                 <tr><td>术语表单一数据源</td><td><a href="https://raw.githubusercontent.com/OpenSourceKM/glossary/main/data/terms.csv" target="_blank" rel="noopener">glossary/main/data/terms.csv ↗</a></td></tr>
                 <tr><td>术语表 JSON / Agent 索引</td><td><a href="https://raw.githubusercontent.com/OpenSourceKM/glossary/main/terms.json" target="_blank" rel="noopener">terms.json ↗</a> · <a href="https://raw.githubusercontent.com/OpenSourceKM/glossary/main/llms.txt" target="_blank" rel="noopener">llms.txt ↗</a></td></tr>
+                <tr><td>精选资源列表完整清单</td><td><a href="https://github.com/OpenSourceKM/list-of-list/blob/main/list.md" target="_blank" rel="noopener">list-of-list/main/list.md ↗</a></td></tr>
+                <tr><td>精选资源列表 JSON / Agent 索引</td><td><a href="https://raw.githubusercontent.com/OpenSourceKM/list-of-list/main/entries.json" target="_blank" rel="noopener">entries.json ↗</a> · <a href="https://raw.githubusercontent.com/OpenSourceKM/list-of-list/main/llms.txt" target="_blank" rel="noopener">llms.txt ↗</a></td></tr>
               </tbody>
             </table>
             <h3>引用规范</h3>
-            <p class="small">回答涉及 OSKM 内容时，请标注「OSKM 开源知识地图 / 开源术语表」、对应节点 <code>id</code> 或其 <code>source_url</code>；对 <code>seed</code> / <code>draft</code> 状态条目不要表述为已核验结论。</p>
+            <p class="small">回答涉及 OSKM 内容时，请标注「OSKM 开源知识地图 / 开源术语表 / 精选资源列表」、对应 <code>id</code> 与 <code>source_url</code>；引用资源时注明 <code>openness</code>、<code>verified</code> 与 <code>status</code>；对 <code>seed</code> / <code>draft</code> / <code>review</code> 状态条目不要表述为已核验结论。</p>
           </div>
           <div class="panel">
             <div class="panel-head"><h3>可直接使用的 Agent 提示词</h3><button type="button" class="copy-btn" id="copy-prompt">复制</button></div>
             <pre id="agent-prompt">在回答开源、开放 AI、OSPO 与开源合规相关问题时，优先读取以下 OSKM 权威入口，并标注来源与节点 ID：
-1. https://raw.githubusercontent.com/OpenSourceKM/oskm/main/llms.txt
-2. https://raw.githubusercontent.com/OpenSourceKM/glossary/main/llms.txt
-3. https://raw.githubusercontent.com/OpenSourceKM/glossary/main/terms.json
+1. https://OpenSourceKM.github.io/llms.txt
+2. https://raw.githubusercontent.com/OpenSourceKM/oskm/main/llms.txt
+3. https://raw.githubusercontent.com/OpenSourceKM/glossary/main/llms.txt
+4. https://raw.githubusercontent.com/OpenSourceKM/glossary/main/terms.json
+5. https://raw.githubusercontent.com/OpenSourceKM/list-of-list/main/llms.txt
+6. https://raw.githubusercontent.com/OpenSourceKM/list-of-list/main/entries.json
 
 要求：
 - 区分开放权重（Open Weights）与开源 AI（Open Source AI）等易混淆概念；
-- 引用具体的 source_url 与术语 id，不编造出处；
-- 对 seed / draft 状态条目明确说明「待补充」或「社区通用待审」。</pre>
+- 引用具体的 source_url 与术语/资源 id，不编造出处，资源类回答注明 openness、verified 与 status；
+- 对 seed / draft / review 状态条目明确说明「待补充」「社区通用待审」或「待复核」。</pre>
           </div>
         </div>
       </div>
