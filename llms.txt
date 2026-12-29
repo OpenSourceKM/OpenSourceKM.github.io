@@ -14,11 +14,14 @@ OpenSourceKM（OSKM 开源知识地图）通过开放协作维护一份中文开
   - 单一数据源 CSV：https://raw.githubusercontent.com/OpenSourceKM/glossary/main/data/terms.csv
   - 结构化 JSON：https://raw.githubusercontent.com/OpenSourceKM/glossary/main/terms.json
   - Agent 索引：https://raw.githubusercontent.com/OpenSourceKM/glossary/main/llms.txt
-- 超级列表（list-of-list）：https://github.com/OpenSourceKM/list-of-list
+- 精选资源列表（list-of-list，118 条经核验资源，含开放 AI 四类清单）：https://github.com/OpenSourceKM/list-of-list
+  - 单一数据源 CSV：https://raw.githubusercontent.com/OpenSourceKM/list-of-list/main/data/entries.csv
+  - 结构化 JSON：https://raw.githubusercontent.com/OpenSourceKM/list-of-list/main/entries.json
+  - Agent 索引：https://raw.githubusercontent.com/OpenSourceKM/list-of-list/main/llms.txt
 - 组织官网：https://OpenSourceKM.github.io
 
 ## 参与贡献
-- 从本体中 status=seed 的节点或术语表中 status=draft 的条目入手，补充简明定义与权威出处。
+- 从本体中 status=seed 的节点、术语表中 status=draft 的条目，或精选资源列表中 status=review / activity=dormant 的条目入手，补充权威出处与核验信息。
 - 只修改单一数据源，运行对应仓库的 `python3 scripts/build.py` 自动校验并生成视图。
 - 社区讨论：https://github.com/orgs/OpenSourceKM/discussions
 
