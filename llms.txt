@@ -37,4 +37,4 @@ OpenSourceKM（OSKM 开源知识地图）通过开放协作维护一份中文开
 - 模型卡是信息揭露文档，不等于许可证授权或安全认证
 
 ## 许可
-CC BY-SA 4.0（与 OSKM 项目一致；术语表正式 LICENSE 待组织确认）
+CC BY-SA 4.0（与 OSKM 项目一致；glossary 仓库 LICENSE 含完整法律文本，规范文本见 https://creativecommons.org/licenses/by-sa/4.0/）
