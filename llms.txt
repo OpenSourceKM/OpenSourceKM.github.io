@@ -13,6 +13,7 @@ OpenSourceKM（OSKM 开源知识地图）通过开放协作维护一份中文开
 - 开源术语表（glossary，113 条 / 93 条已核对权威出处）：https://github.com/OpenSourceKM/glossary
   - 单一数据源 CSV：https://raw.githubusercontent.com/OpenSourceKM/glossary/main/data/terms.csv
   - 结构化 JSON：https://raw.githubusercontent.com/OpenSourceKM/glossary/main/terms.json
+  - 完整词条（Markdown）：https://github.com/OpenSourceKM/glossary/blob/main/terms.md
   - Agent 索引：https://raw.githubusercontent.com/OpenSourceKM/glossary/main/llms.txt
 - 精选资源列表（list-of-list，118 条经核验资源，含开放 AI 四类清单）：https://github.com/OpenSourceKM/list-of-list
   - 单一数据源 CSV：https://raw.githubusercontent.com/OpenSourceKM/list-of-list/main/data/entries.csv
